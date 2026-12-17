@@ -1,0 +1,48 @@
+name: FlopiaPerks
+version: 2.1.0
+main: ru.flopia.flopiaperks.FlopiaPerks
+api-version: '26.2'
+author: Flopia
+description: VIP and VIP+ perks for Paper 26.2.
+softdepend: [LuckPerms]
+commands:
+  perks:
+    description: FlopiaPerks player commands
+    usage: /perks
+  perksadmin:
+    description: FlopiaPerks administration
+    usage: /perksadmin
+  hat:
+    description: Wear the item in your main hand
+    usage: /hat
+  workbench:
+    description: Open a workbench
+    usage: /workbench
+  enderchest:
+    description: Open your ender chest
+    usage: /enderchest
+  feed:
+    description: Restore hunger
+    usage: /feed
+  anvil:
+    description: Open an anvil
+    usage: /anvil
+  stonecutter:
+    description: Open a stonecutter
+    usage: /stonecutter
+  loom:
+    description: Open a loom
+    usage: /loom
+  near:
+    description: Find nearby players
+    usage: /near
+permissions:
+  flopiaperks.rank.vip:
+    description: FlopiaPerks VIP access
+    default: false
+  flopiaperks.rank.vipplus:
+    description: FlopiaPerks VIP+ access
+    default: false
+  flopiaperks.admin:
+    description: FlopiaPerks administration access
+    default: op
